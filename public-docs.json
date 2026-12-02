@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "base": "https://hub.yianso.cn",
+  "docs": [
+    {
+      "kind": "html",
+      "path": "/html/code2.html",
+      "url": "https://hub.yianso.cn/html/code2.html",
+      "title": "code2"
+    },
+    {
+      "kind": "html",
+      "path": "/html/devtools-wechat.html",
+      "url": "https://hub.yianso.cn/html/devtools-wechat.html",
+      "title": "devtools-wechat"
+    },
+    {
+      "kind": "md",
+      "path": "/md/DevTools.md",
+      "url": "https://hub.yianso.cn/md/DevTools.md",
+      "title": "DevTools",
+      "rawUrl": "https://hub.yianso.cn/md/DevTools.md?raw=1"
+    }
+  ]
+}
